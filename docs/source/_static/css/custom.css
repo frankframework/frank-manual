@@ -2,12 +2,29 @@
     white-space: inherit;
 }
 
-/* Banner shown on every page to point readers to the new documentation */
-.rst-content .outdated-banner {
+/* Banner shown on every page to point readers to the new documentation.
+   Styled like a warning admonition, but with own class names; see _templates/layout.html. */
+.rst-content .ff-outdated-banner {
+    padding: 12px;
+    line-height: 24px;
     margin-bottom: 24px;
+    background: #ffedcc;
     font-size: 1.05em;
 }
 
-.rst-content .outdated-banner a {
+.rst-content .ff-outdated-banner p {
+    margin-bottom: 0;
+}
+
+.rst-content .ff-outdated-banner p.ff-outdated-banner-title {
+    color: #fff;
+    font-weight: 700;
+    display: block;
+    background: #f0b37e;
+    margin: -12px -12px 12px;
+    padding: 6px 12px;
+}
+
+.rst-content .ff-outdated-banner a {
     font-weight: bold;
 }

@@ -1,8 +1,13 @@
 {% extends "!layout.html" %}
 
+{#-
+  Do not use the classes "admonition warning" or role="alert" on this banner.
+  Read the Docs strips such elements from served pages, because they look like
+  the version warning it used to inject itself.
+-#}
 {%- block document %}
-<div class="admonition warning outdated-banner" role="alert">
-  <p class="admonition-title">This manual is outdated</p>
+<div class="ff-outdated-banner">
+  <p class="ff-outdated-banner-title">This manual is outdated</p>
   <p>
     The Frank!Manual is no longer maintained. All up-to-date documentation can now be found at
     <a href="https://docs.frankframework.org/">https://docs.frankframework.org/</a>.
