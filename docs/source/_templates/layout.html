@@ -1,0 +1,12 @@
+{% extends "!layout.html" %}
+
+{%- block document %}
+<div class="admonition warning outdated-banner" role="alert">
+  <p class="admonition-title">This manual is outdated</p>
+  <p>
+    The Frank!Manual is no longer maintained. All up-to-date documentation can now be found at
+    <a href="https://docs.frankframework.org/">https://docs.frankframework.org/</a>.
+  </p>
+</div>
+{{ super() }}
+{%- endblock %}
